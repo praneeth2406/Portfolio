@@ -3,7 +3,7 @@ export default function Contact() {
     <section id="contact" className="py-20 px-5 text-center bg-gray-800">
       <h2 className="text-4xl font-bold mb-6">Contact</h2>
 
-      <p className="mb-8 text-lg">Email: yourmail@example.com</p>
+      <p className="mb-8 text-lg">Email: dabbetpraneeth@gmail.com</p>
 
       <form className="max-w-lg mx-auto grid gap-4">
         <input className="p-3 rounded bg-gray-700" type="text" placeholder="Your Name" />
